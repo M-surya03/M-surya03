@@ -1,5 +1,3 @@
-## Hi there 👋
-
 # 💫 About Me:
 🔭 I’m currently working on<br>AI-powered projects like Agentic AI systems, Mental Health AI Agents, and AI-based automation platforms.<br><br>👯 I’m looking to collaborate on<br>Open-source AI projects, Machine Learning systems, and AI Agent development.<br><br>🤝 I’m looking for help with<br>Advanced LLM development, Agent architectures, and scalable AI system design.<br><br>🌱 I’m currently learning<br>Agentic AI, Large Language Models (LLMs), AI System Architecture, and Advanced Machine Learning.<br><br>💬 Ask me about<br>Artificial Intelligence, Machine Learning, Deep Learning, AI Agents, and Web + AI integration.<br><br>⚡ Fun fact<br>I love building AI systems that solve real-world problems and turn ideas into working products.
 
