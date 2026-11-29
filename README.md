@@ -64,7 +64,7 @@ I'm an Artificial Intelligence and Data Science undergraduate passionate about b
 
 </td>
 
-<td width="35%" align="center" valign="middle">
+<td width="45%" align="center" valign="middle">
 
 <img src="assets/profile.jpg" width="200" alt="GitHub Avatar" style="border-radius:50%;"/>
 
