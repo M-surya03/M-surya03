@@ -62,13 +62,15 @@ I'm an Artificial Intelligence and Data Science undergraduate passionate about b
 
 **My philosophy:** Learn continuously, build fearlessly, and create technology that makes a difference.
 
-</td>
+<td width="25%" align="center" valign="top">
 
-<td width="45%" align="center" valign="middle">
+<br/>
 
-<img src="assets/profile.jpg" width="300" alt="GitHub Avatar" style="border-radius:50%;"/>
-
-<br/><br/>
+<img
+  src="assets/profile.jpg"
+  width="350"
+  alt="GitHub Avatar"
+/>
 
 <img src="https://img.shields.io/badge/AI%20Enthusiast-FF69B4?style=for-the-badge"/>
 <br/>
